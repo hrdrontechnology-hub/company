@@ -1,3 +1,3 @@
 # DRON TECHNOLOGY
 
-About and company stats added.
+Process and contact sections added.
